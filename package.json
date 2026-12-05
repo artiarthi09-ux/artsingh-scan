@@ -1,0 +1,11 @@
+{
+  "name": "arti-singh-exclusive",
+  "version": "1.0.0",
+  "description": "Premium landing page with checkout flow for Arti Singh",
+  "scripts": {
+    "dev": "node dev-server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
